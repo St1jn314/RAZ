@@ -5,7 +5,9 @@ Hoofdstuk 6 – Reanimatie en EHBO van de opleiding Redder aan Zee (2024-2025), 
 en een resultaatoverzicht op het einde.
 
 - `index.html`, `style.css`, `app.js` – de site (geen build-stap, geen externe afhankelijkheden)
-- `hoofdstukken/h6.js` – Hoofdstuk 6 (274 vragen, delen 1-6). De eerste optie is telkens het juiste
+- `hoofdstukken/h4.js` – Hoofdstuk 4, Gevaarsituaties en meteorologie (154 vragen)
+- `hoofdstukken/h5.js` – Hoofdstuk 5, Werk- en hulpmiddelen (140 vragen)
+- `hoofdstukken/h6.js` – Hoofdstuk 6, Reanimatie en EHBO (274 vragen). De eerste optie is telkens het juiste
   antwoord; de app schudt de volgorde.
 - `CNAME` – eigen domein `raz.cdrone.eu` voor GitHub Pages
 
