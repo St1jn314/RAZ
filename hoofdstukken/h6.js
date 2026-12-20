@@ -1,16 +1,18 @@
-// Vragenbank Hoofdstuk 6 – Reanimatie en EHBO (Opleiding Redder aan Zee 2024-2025)
-// Formaat: d = deel (1-6), q = vraag, o = 4 opties (de EERSTE optie is altijd het juiste antwoord;
-// de app schudt de volgorde), u = korte uitleg.
-window.DELEN = {
-  1: "De vitale functies",
-  2: "Medische regulatie",
-  3: "Reanimatieprocedures",
-  4: "Verdrinking en onderkoeling",
-  5: "Omgevingsfactoren en gezondheid",
-  6: "EHBO"
-};
-
-window.QUESTIONS = [
+// Hoofdstuk 6 – Reanimatie en EHBO (Opleiding Redder aan Zee 2024-2025)
+// Vraagformaat: d = deel, q = vraag, o = 4 opties (de EERSTE is altijd juist; de app schudt), u = uitleg.
+RAZ.hoofdstuk({
+  nr: 6,
+  titel: "Reanimatie en EHBO",
+  kort: "Vitale functies, 112, reanimatie, verdrinking, onderkoeling en EHBO op het strand.",
+  delen: {
+    1: "De vitale functies",
+    2: "Medische regulatie",
+    3: "Reanimatieprocedures",
+    4: "Verdrinking en onderkoeling",
+    5: "Omgevingsfactoren en gezondheid",
+    6: "EHBO"
+  },
+  vragen: [
 // ───────────── DEEL 1: DE VITALE FUNCTIES ─────────────
 {d:1,q:"Welke reeks bevat de vijf belangrijkste vitale functies?",o:["Luchtweg, ademhaling, circulatie, bewustzijn en lichaamstemperatuur","Luchtweg, ademhaling, bloeddruk, pupilreactie en lichaamstemperatuur","Ademhaling, circulatie, bewustzijn, spijsvertering en bloeddruk","Luchtweg, ademhaling, circulatie, hartritme en zuurstofsaturatie"],u:"De vijf vitale functies zijn airway, breathing, circulation, disability (bewustzijn) en exposure (temperatuur)."},
 {d:1,q:"Welke vitale functie wordt als eerste gecontroleerd?",o:["De luchtweg","De circulatie","Het bewustzijn","De lichaamstemperatuur"],u:"Zonder vrije luchtweg kunnen de andere vitale functies niet functioneren."},
@@ -296,4 +298,5 @@ window.QUESTIONS = [
 {d:6,q:"Hoe warm mag het water maximaal zijn om een kwallenbeet of pietermansteek in onder te dompelen?",o:["Maximaal 45°C","Maximaal 25°C","Maximaal 60°C","Het moet ijskoud zijn"],u:"Warm water (max. 45°C) verlicht de pijn: bij een kwallenbeet ongeveer 30 minuten, bij een pietermansteek tot de pijn verlicht is."},
 {d:6,q:"Welke symptomen passen bij een pietermansteek?",o:["Hevige pijn rond de steekplaats met één tot drie bebloede puntjes","Streepvormige roodheid over het hele been met hevige jeuk","Tintelingen rond de mond en in de vingers na snel ademen","Grote blaren over een groot oppervlak met weinig pijn"],u:"Soms zit de stekel nog in de voet. Een veralgemeende reactie geeft vooral ademhalingsproblemen."},
 {d:6,q:"Wat is een andere naam voor de veiligheidshouding?",o:["Stabiele zijligging","Leeshouding","Halfzittende houding","Trendelenburghouding"],u:"Een bewusteloos slachtoffer dat normaal ademt, leg je in veiligheidshouding (stabiele zijligging)."}
-];
+]
+});

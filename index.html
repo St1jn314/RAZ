@@ -2,74 +2,131 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>RAZ – Oefenvragen Reanimatie en EHBO</title>
-<meta name="description" content="Oefen met willekeurige meerkeuzevragen over Hoofdstuk 6 – Reanimatie en EHBO van de opleiding Redder aan Zee, met giscorrectie.">
-<meta name="theme-color" content="#0b3a53">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23d62828'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23fff8ec'/%3E%3Cpath d='M32 4a28 28 0 0 1 28 28H45A13 13 0 0 0 32 19z M32 60A28 28 0 0 1 4 32h15a13 13 0 0 0 13 13z' fill='%23fff8ec'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAZ oefenvragen</title>
+<meta name="claude:search" content="Oefenquiz voor de opleiding Redder aan Zee met meerkeuzevragen per hoofdstuk. Je kiest een hoofdstuk en delen, beantwoordt 20 willekeurige vragen met vier opties en krijgt een score op 20 met giscorrectie. Strandposter met zee, redderspost en reddingsboei in zeeblauw, zand, rood en geel.">
+<meta name="description" content="Oefen met willekeurige meerkeuzevragen per hoofdstuk van de opleiding Redder aan Zee, met giscorrectie.">
+<meta name="theme-color" content="#0a4a66">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23e63946'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23fff'/%3E%3Cpath d='M32 4a28 28 0 0 1 28 28H45A13 13 0 0 0 32 19z M32 60A28 28 0 0 1 4 32h15a13 13 0 0 0 13 13z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
 <header class="top">
-  <div class="wrap top-inner">
-    <a class="brand" href="./" aria-label="RAZ startpagina">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#d62828"/><circle cx="32" cy="32" r="13" fill="#fff8ec"/><path d="M32 4a28 28 0 0 1 28 28H45A13 13 0 0 0 32 19z M32 60A28 28 0 0 1 4 32h15a13 13 0 0 0 13 13z" fill="#fff8ec"/></svg>
-      <span><strong>RAZ</strong> oefenvragen</span>
-    </a>
-    <span class="chapter">Hoofdstuk 6 · Reanimatie en EHBO</span>
-  </div>
+  <a class="brand" href="#start" aria-label="RAZ start">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28" fill="#e63946"/><circle cx="32" cy="32" r="13" fill="#0a4a66"/><path d="M32 4a28 28 0 0 1 28 28H45A13 13 0 0 0 32 19z M32 60A28 28 0 0 1 4 32h15a13 13 0 0 0 13 13z" fill="#fff"/></svg>
+    <span>RAZ <em>oefenvragen</em></span>
+  </a>
+  <span class="crumb" id="crumb">Redder aan Zee</span>
 </header>
 
-<main class="wrap" id="app">
-
-  <!-- START -->
-  <section id="screen-start" class="screen">
-    <div class="hero">
-      <p class="eyebrow">Opleiding Redder aan Zee</p>
-      <h1>Test je kennis van reanimatie en EHBO</h1>
-      <p class="lead">Elke sessie telt <strong>20 willekeurige meerkeuzevragen</strong> met telkens vier antwoorden. Er geldt <strong>giscorrectie</strong>, net als op het examen.</p>
+<!-- ============ START ============ -->
+<section id="v-start" class="view">
+  <div class="hero">
+    <svg class="scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
+        <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sea1)"/><stop offset="1" stop-color="var(--sea2)"/></linearGradient>
+        <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sand1)"/><stop offset="1" stop-color="var(--sand2)"/></linearGradient>
+      </defs>
+      <rect width="1200" height="520" fill="url(#sky)"/>
+      <circle cx="1010" cy="110" r="90" fill="var(--sun)" opacity=".18"/>
+      <circle cx="1010" cy="110" r="58" fill="var(--sun)"/>
+      <path d="M120 120q30-22 60 0q26-10 44 8H110q-4-8 10-8z" fill="#fff" opacity=".8"/>
+      <path d="M760 70q24-18 50 0q22-8 36 6h-96q-2-6 10-6z" fill="#fff" opacity=".7"/>
+      <rect y="250" width="1200" height="170" fill="url(#sea)"/>
+      <g class="waves">
+        <path d="M0 262q50-14 100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0v40H0z" fill="var(--sea1)" opacity=".55"/>
+        <path d="M-50 300q50-12 100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0v30H-50z" fill="#fff" opacity=".22"/>
+        <path d="M0 350q60-14 120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0t120 0v30H0z" fill="#fff" opacity=".16"/>
+      </g>
+      <path d="M0 400q300-40 600-10t600-20v150H0z" fill="url(#sand)"/>
+      <path d="M0 405q300-36 600-8t600-18" fill="none" stroke="#fff" stroke-width="5" opacity=".6"/>
+      <rect x="640" y="250" width="6" height="160" fill="#6b5a46"/>
+      <g class="flag"><path d="M646 254q40 6 70 0v42q-30 6-70 0z" fill="#ffd23f"/><path d="M646 254q40 6 70 0v21q-30 6-70 0z" fill="#e63946"/></g>
+      <g>
+        <ellipse cx="870" cy="438" rx="110" ry="12" fill="#000" opacity=".12"/>
+        <path d="M800 430l30-150M940 430l-30-150M812 370h116M820 330h100" stroke="#7a5b3b" stroke-width="9" fill="none"/>
+        <rect x="806" y="240" width="128" height="48" rx="6" fill="#e63946"/>
+        <rect x="806" y="240" width="128" height="16" fill="#fff" opacity=".25"/>
+        <rect x="822" y="252" width="40" height="24" rx="3" fill="#bdeaff"/>
+        <rect x="878" y="252" width="40" height="24" rx="3" fill="#bdeaff"/>
+        <path d="M790 244l80-46 80 46z" fill="#ffd23f"/>
+        <path d="M870 198l80 46h-80z" fill="#e8b400"/>
+        <rect x="866" y="168" width="4" height="32" fill="#6b5a46"/>
+        <path d="M870 170h30l-6 8 6 8h-30z" fill="#e63946"/>
+        <rect x="812" y="292" width="116" height="10" fill="#c22d39"/>
+      </g>
+      <g transform="translate(470 440)">
+        <ellipse cx="6" cy="30" rx="62" ry="10" fill="#000" opacity=".14"/>
+        <circle r="52" fill="#e63946"/>
+        <path d="M0-52a52 52 0 0 1 52 52h-24a28 28 0 0 0-28-28zM0 52a52 52 0 0 1-52-52h24a28 28 0 0 0 28 28z" fill="#fff"/>
+        <circle r="28" fill="var(--sand1)"/>
+        <circle r="52" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="4"/>
+      </g>
+    </svg>
+    <div class="hero-copy">
+      <h1>Klaar voor je examen <span>Redder aan Zee?</span></h1>
+      <p>Kies een hoofdstuk en beantwoord 20 willekeurige meerkeuzevragen, met giscorrectie zoals op het echte examen.</p>
+      <div class="kpis" id="kpis"></div>
     </div>
+  </div>
 
-    <div class="card rules">
-      <h2>Zo wordt er gescoord</h2>
-      <ul class="score-rules">
-        <li><span class="pill ok">+1</span> juist antwoord</li>
-        <li><span class="pill bad">−⅓</span> fout antwoord</li>
-        <li><span class="pill neutral">0</span> blanco (‘Ik weet het niet’)</li>
-      </ul>
-      <p class="muted small">Gokken loont dus niet: bij vier opties levert willekeurig gokken gemiddeld 0 punten op. Twijfel je echt? Laat de vraag dan blanco.</p>
+  <div class="band">
+    <h2 class="sec">Hoofdstukken</h2>
+    <div class="chapters" id="chapters"></div>
+
+    <div class="rules">
+      <div><b class="pill ok">+1</b><span>juist antwoord</span></div>
+      <div><b class="pill bad">−⅓</b><span>fout antwoord</span></div>
+      <div><b class="pill nu">0</b><span>blanco, ‘Ik weet het niet’</span></div>
+      <p>Willekeurig gokken levert bij vier opties gemiddeld 0 punten op. Twijfel je echt, laat dan blanco.</p>
     </div>
+  </div>
+</section>
 
-    <div class="card">
-      <h2>Welke delen wil je oefenen?</h2>
-      <div id="part-list" class="parts"></div>
-      <div class="row between">
-        <button type="button" class="link" id="toggle-all">Alles (de)selecteren</button>
-        <span class="muted small" id="pool-count"></span>
+<!-- ============ HOOFDSTUK ============ -->
+<section id="v-chapter" class="view" hidden>
+  <div class="ch-head">
+    <div class="band">
+      <button type="button" class="back" id="back-start">← Alle hoofdstukken</button>
+      <div class="ch-title">
+        <span class="ch-nr" id="ch-nr">6</span>
+        <div><h1 id="ch-title"></h1><p id="ch-sub"></p></div>
       </div>
     </div>
-
-    <div class="card">
+  </div>
+  <div class="band">
+    <div class="panel">
+      <div class="row between"><h2>Welke delen oefen je?</h2><button type="button" class="link" id="toggle-all">Alles aan/uit</button></div>
+      <div id="part-list" class="parts"></div>
+      <p class="muted" id="pool-count"></p>
+    </div>
+    <div class="panel">
       <label class="switch">
         <input type="checkbox" id="opt-feedback" checked>
         <span class="slider" aria-hidden="true"></span>
-        <span><strong>Toon het juiste antwoord meteen</strong><br><span class="muted small">Uit = examenmodus: je ziet alles pas op het einde.</span></span>
+        <span><b>Toon het juiste antwoord meteen</b><br><span class="muted">Uit = examenmodus: alles pas op het einde.</span></span>
       </label>
     </div>
+    <button type="button" class="btn primary big" id="btn-start">Start 20 vragen</button>
+    <p class="muted center" id="start-hint"></p>
+  </div>
+</section>
 
-    <button type="button" class="btn primary big" id="btn-start">Start een sessie van 20 vragen</button>
-    <p class="muted small center" id="start-hint"></p>
-  </section>
-
-  <!-- QUIZ -->
-  <section id="screen-quiz" class="screen" hidden>
-    <div class="progress-row">
+<!-- ============ QUIZ ============ -->
+<section id="v-quiz" class="view" hidden>
+  <div class="band quiz">
+    <div class="q-top">
       <span id="q-counter" class="counter">Vraag 1 / 20</span>
-      <button type="button" class="link small" id="btn-quit">Stoppen</button>
+      <button type="button" class="link" id="btn-quit">Stoppen</button>
     </div>
-    <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0"><div id="progress-bar"></div></div>
+    <div class="dots" id="dots"></div>
 
-    <article class="card question">
+    <article class="qcard">
       <p class="part-tag" id="q-part"></p>
       <h2 id="q-text" tabindex="-1"></h2>
       <div id="q-options" class="options" role="radiogroup" aria-labelledby="q-text"></div>
@@ -81,47 +138,56 @@
       <button type="button" class="btn primary" id="btn-confirm" disabled>Bevestig</button>
       <button type="button" class="btn primary" id="btn-next" hidden>Volgende vraag</button>
     </div>
-    <p class="muted small center kbd-hint">Sneltoetsen: <kbd>1</kbd>–<kbd>4</kbd> kiezen · <kbd>Enter</kbd> bevestigen · <kbd>0</kbd> blanco</p>
-  </section>
+    <p class="muted center kbd">Sneltoetsen: <kbd>1</kbd>–<kbd>4</kbd> kiezen · <kbd>Enter</kbd> bevestigen · <kbd>0</kbd> blanco</p>
+  </div>
+</section>
 
-  <!-- RESULT -->
-  <section id="screen-result" class="screen" hidden>
-    <div class="card result-hero">
-      <p class="eyebrow">Resultaat</p>
-      <div class="big-score"><span id="r-score">0</span><small>/ 20</small></div>
-      <p id="r-verdict" class="verdict"></p>
-      <div class="stats">
-        <div><strong id="r-good">0</strong><span>juist</span></div>
-        <div><strong id="r-bad">0</strong><span>fout</span></div>
-        <div><strong id="r-blank">0</strong><span>blanco</span></div>
+<!-- ============ RESULTAAT ============ -->
+<section id="v-result" class="view" hidden>
+  <div class="res-hero">
+    <div class="band res-in">
+      <div class="ring">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="r-bg"/><circle cx="60" cy="60" r="52" class="r-fg" id="r-arc"/></svg>
+        <div class="ring-txt"><b id="r-score">0</b><span>/ 20</span></div>
       </div>
-      <p class="muted small" id="r-raw"></p>
+      <div class="res-copy">
+        <p id="r-verdict" class="verdict"></p>
+        <div class="stats">
+          <div class="s ok"><b id="r-good">0</b><span>juist</span></div>
+          <div class="s bad"><b id="r-bad">0</b><span>fout</span></div>
+          <div class="s nu"><b id="r-blank">0</b><span>blanco</span></div>
+        </div>
+        <p class="calc" id="r-raw"></p>
+      </div>
     </div>
+  </div>
 
-    <div class="card">
-      <h2>Per deel</h2>
-      <div id="r-parts" class="part-scores"></div>
+  <div class="band">
+    <div class="res-grid">
+      <div class="panel">
+        <h2>Per deel</h2>
+        <div id="r-parts" class="part-scores"></div>
+      </div>
+      <div class="res-actions">
+        <button type="button" class="btn primary" id="btn-again">Nieuwe sessie</button>
+        <button type="button" class="btn ghost" id="btn-retry-wrong">Foute en blanco vragen opnieuw</button>
+        <button type="button" class="btn ghost" id="btn-home">Ander hoofdstuk</button>
+      </div>
     </div>
-
-    <div class="actions stack">
-      <button type="button" class="btn primary" id="btn-again">Nieuwe sessie</button>
-      <button type="button" class="btn ghost" id="btn-retry-wrong">Foute en blanco vragen opnieuw</button>
-      <button type="button" class="btn ghost" id="btn-home">Terug naar start</button>
-    </div>
-
-    <div class="card">
+    <div class="panel">
       <h2>Overzicht van je antwoorden</h2>
       <ol id="r-review" class="review"></ol>
     </div>
-  </section>
+  </div>
+</section>
 
-</main>
-
-<footer class="foot wrap">
-  <p>Oefenvragen opgesteld op basis van de cursus, de presentatie en de voorbeeldvragen van Hoofdstuk 6 (opleidingsjaar 2024-2025). De cursus blijft de referentie voor het examen.</p>
+<footer class="foot band">
+  <p>Oefenvragen opgesteld op basis van de cursussen, presentaties en voorbeeldvragen van de opleiding Redder aan Zee. De cursus blijft de referentie voor het examen.</p>
 </footer>
 
-<script src="questions.js"></script>
 <script src="app.js"></script>
+<!-- Hoofdstukken: voeg hier één regel toe per nieuw hoofdstuk -->
+<script src="hoofdstukken/h6.js"></script>
+<script>RAZ.start();</script>
 </body>
 </html>
